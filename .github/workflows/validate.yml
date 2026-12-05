@@ -83,7 +83,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           repository: cursor/plugins
-          ref: 0b46ec399d55f2829e88822998f53b84944837d3
+          ref: a0ddd1a6e4d568ff68fd6a7c3612192808f19c8e
           path: .upstream/cursor-plugins
           sparse-checkout: pstack
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5

@@ -1,7 +1,7 @@
 {
   "pstack": {
     "repository": "https://github.com/cursor/plugins/tree/main/pstack",
-    "commit": "0b46ec399d55f2829e88822998f53b84944837d3",
+    "commit": "a0ddd1a6e4d568ff68fd6a7c3612192808f19c8e",
     "renames": {
       "ketchup": "ketchup",
       "poteto-mode": "meta-mode",
@@ -157,6 +157,10 @@
           {
             "from": "- A contested design that's expensive to reverse gets `/architect`, then `/interrogate` before shipping.",
             "to": "- A contested design that's expensive to reverse gets `/architect`, then a prototype, `/statechart`, or formal verification before shipping. Evidence settles it better than another review."
+          },
+          {
+            "from": "(`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/**`, `.cursor/skills/**`, and architecture docs)",
+            "to": "(`AGENTS.md`, `CLAUDE.md`, the active Harness's rule files and project skill roots, and architecture docs)"
           }
         ]
       },

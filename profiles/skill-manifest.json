@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sources": {
-    "pstack": "0b46ec399d55f2829e88822998f53b84944837d3",
+    "pstack": "a0ddd1a6e4d568ff68fd6a7c3612192808f19c8e",
     "mattpocock/skills": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
   },
   "files": {
@@ -222,8 +222,8 @@
     "skills/meta-mode/playbooks/eval.md": {
       "upstream": "pstack",
       "source": "skills/poteto-mode/playbooks/eval.md",
-      "sourceDigest": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
-      "targetDigest": "91135abca2b4c80b1349e84309de53620d740fe1c89e39ff9fed905bb2b81885"
+      "sourceDigest": "196940939bf05151705705e333ef73e12beabe8c362f4a4593aa69fe6705cb9f",
+      "targetDigest": "b919eb0797a6f92fa1c913811c0cb9ff3e9fa99984760bb4a6c36970fabaef68"
     },
     "skills/meta-mode/playbooks/feature.md": {
       "upstream": "pstack",
@@ -351,13 +351,19 @@
     "skills/mstack-help/SKILL.md": {
       "upstream": null,
       "reason": "mstack-only entry skill that routes setup and usage questions; no upstream skill covers this repository.",
-      "targetDigest": "f12f3d49c67b8583c74c4d51b1c4342a95403a8f77e17f5ae84b21591097c9d0"
+      "targetDigest": "983cd3c887fb4b240282717b745c2cebbd49d24fc49837821f813359e374ee43"
     },
     "skills/no-comments/SKILL.md": {
       "upstream": "pstack",
       "source": "skills/no-comments/SKILL.md",
       "sourceDigest": "054a46f2662c725add02d9e0440d8dcb4351f3bd0afcf797acc22a501b527b54",
       "targetDigest": "2c88bf5a30c8d0d4c9d901a9413015a8834bb519cb813e65db5fcedd5daa2144"
+    },
+    "skills/no-prose/SKILL.md": {
+      "upstream": "pstack",
+      "source": "skills/no-prose/SKILL.md",
+      "sourceDigest": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+      "targetDigest": "3cced2d83dbc9fb05c2bec16b578844098cc184d7091fafc86fe37b2adcc4443"
     },
     "skills/principle-attack-the-premise/SKILL.md": {
       "upstream": "pstack",
@@ -530,6 +536,12 @@
       "sourceDigest": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e",
       "targetDigest": "9228fa832d848df1bb177b1c444330767280230454f988ad5fe4f96535a3fa21"
     },
+    "skills/reframe/SKILL.md": {
+      "upstream": "pstack",
+      "source": "skills/reframe/SKILL.md",
+      "sourceDigest": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+      "targetDigest": "889d63ecd9a93b6b211f2036b18b03e24e60f25baa14ca411f1e2dbf2c65fa29"
+    },
     "skills/setup-mstack/references/hosts/t3code.md": {
       "upstream": null,
       "reason": "Local portability guidance or implementation; review alongside its owning skill.",
@@ -569,8 +581,8 @@
     "skills/statechart/references/render.md": {
       "upstream": "pstack",
       "source": "skills/statechart/references/render.md",
-      "sourceDigest": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
-      "targetDigest": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4"
+      "sourceDigest": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
+      "targetDigest": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84"
     },
     "skills/statechart/scripts/backends/cfg.ts": {
       "upstream": "pstack",
@@ -668,6 +680,138 @@
       "sourceDigest": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
       "targetDigest": "0b4f141831898de59a1c79f147df66cce5eb4ddce8ce709ba8e604438067d53b"
     },
+    "skills/statechart/scripts/lean/backends/lemma-chart.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "sourceDigest": "c90c125007747336a47c49c5c07fdbb414fd77773d7f58f1d526fd92a05472e4",
+      "targetDigest": "c90c125007747336a47c49c5c07fdbb414fd77773d7f58f1d526fd92a05472e4"
+    },
+    "skills/statechart/scripts/lean/backends/mermaid.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/backends/mermaid.ts",
+      "sourceDigest": "d199fc34b2d7fe880ccccdfb19c2a27808d9cbbaf9300b5ae84034f369d70e7d",
+      "targetDigest": "d199fc34b2d7fe880ccccdfb19c2a27808d9cbbaf9300b5ae84034f369d70e7d"
+    },
+    "skills/statechart/scripts/lean/backends/proof-chart.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "sourceDigest": "e6655614a47d6319579588899daa59ebb45806721e0d04504b26e12d276de9f3",
+      "targetDigest": "e6655614a47d6319579588899daa59ebb45806721e0d04504b26e12d276de9f3"
+    },
+    "skills/statechart/scripts/lean/backends/report.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/backends/report.ts",
+      "sourceDigest": "794fc1df2b7321d6d8f3c3e3879f84b50c29fffbdc7018c91a611d7508fa05c2",
+      "targetDigest": "794fc1df2b7321d6d8f3c3e3879f84b50c29fffbdc7018c91a611d7508fa05c2"
+    },
+    "skills/statechart/scripts/lean/Extract.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/Extract.lean",
+      "sourceDigest": "7ac260dc2d1aa59ee5d3c1b3a668acd763f6a8f246dd0503f3b7b605770c5e77",
+      "targetDigest": "61facbc8670af16694ce8ebdf46d1952f2cc17ccb21fcbdda7bb913f638a973e"
+    },
+    "skills/statechart/scripts/lean/frontends/facts.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/frontends/facts.ts",
+      "sourceDigest": "cbeff21342242e5ed0f714e5c3c930ca3dcf40513bdf89bd1b0fa9f5eb505759",
+      "targetDigest": "cbeff21342242e5ed0f714e5c3c930ca3dcf40513bdf89bd1b0fa9f5eb505759"
+    },
+    "skills/statechart/scripts/lean/frontends/view.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/frontends/view.ts",
+      "sourceDigest": "deaaf238594b757b95ecf1632411b4b61bf6a34e78421535e839a9fe718e8260",
+      "targetDigest": "deaaf238594b757b95ecf1632411b4b61bf6a34e78421535e839a9fe718e8260"
+    },
+    "skills/statechart/scripts/lean/ir.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/ir.ts",
+      "sourceDigest": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
+      "targetDigest": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503"
+    },
+    "skills/statechart/scripts/lean/passes/attribute.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/attribute.ts",
+      "sourceDigest": "dbe3315db2d3dcb32998dbed0cfeec6bc5360b55dbc3e4fee4c5f12e079176ab",
+      "targetDigest": "dbe3315db2d3dcb32998dbed0cfeec6bc5360b55dbc3e4fee4c5f12e079176ab"
+    },
+    "skills/statechart/scripts/lean/passes/blocks.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/blocks.ts",
+      "sourceDigest": "109a3e45ee6f27f986e55ac327a47939615c67b55f8ee4ff9ab7850b58ebfe99",
+      "targetDigest": "109a3e45ee6f27f986e55ac327a47939615c67b55f8ee4ff9ab7850b58ebfe99"
+    },
+    "skills/statechart/scripts/lean/passes/budget.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/budget.ts",
+      "sourceDigest": "49869391e08720abb1e75e5dc8ebf1fe83ed83f80d8810d8b6628d10f27cfae9",
+      "targetDigest": "49869391e08720abb1e75e5dc8ebf1fe83ed83f80d8810d8b6628d10f27cfae9"
+    },
+    "skills/statechart/scripts/lean/passes/check.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/check.ts",
+      "sourceDigest": "89cae883e2e5592abfff145ad1286c12953d7a5476eb68da747c7fc4d7fc0ace",
+      "targetDigest": "89cae883e2e5592abfff145ad1286c12953d7a5476eb68da747c7fc4d7fc0ace"
+    },
+    "skills/statechart/scripts/lean/passes/contract.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/contract.ts",
+      "sourceDigest": "f5ff285e501409e3e7f9b2e36d6ff275e2e2bc2b9f856a9367adf684e0c27911",
+      "targetDigest": "f5ff285e501409e3e7f9b2e36d6ff275e2e2bc2b9f856a9367adf684e0c27911"
+    },
+    "skills/statechart/scripts/lean/passes/fold.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/fold.ts",
+      "sourceDigest": "02ad1e9839a7b8cd531311ff4354a63b47537682d9ab142aa010bcc4579ca907",
+      "targetDigest": "02ad1e9839a7b8cd531311ff4354a63b47537682d9ab142aa010bcc4579ca907"
+    },
+    "skills/statechart/scripts/lean/passes/inline.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/inline.ts",
+      "sourceDigest": "bbf380d3d6808c8cb728c4f42cfbd8418514903f656916d8ad7a2f01d53d6ba0",
+      "targetDigest": "bbf380d3d6808c8cb728c4f42cfbd8418514903f656916d8ad7a2f01d53d6ba0"
+    },
+    "skills/statechart/scripts/lean/passes/mark.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/mark.ts",
+      "sourceDigest": "4516f74b77b0881d1c835daa1d963d8524d270e38c00da0741479d9b0e991a45",
+      "targetDigest": "4516f74b77b0881d1c835daa1d963d8524d270e38c00da0741479d9b0e991a45"
+    },
+    "skills/statechart/scripts/lean/passes/reduce.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/reduce.ts",
+      "sourceDigest": "ad0c7405e9362ddc32d609fcefbc290270046bcf693f022ab9e419221de16151",
+      "targetDigest": "ad0c7405e9362ddc32d609fcefbc290270046bcf693f022ab9e419221de16151"
+    },
+    "skills/statechart/scripts/lean/passes/trust.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/trust.ts",
+      "sourceDigest": "ca1796c6b94d6ab25025d0b27ea4944973ec24ad4a594fb80a20e507097d848c",
+      "targetDigest": "ca1796c6b94d6ab25025d0b27ea4944973ec24ad4a594fb80a20e507097d848c"
+    },
+    "skills/statechart/scripts/lean/passes/view-lemmas.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "sourceDigest": "c119f8fcc76dfcf8e0fae348abd44772dd37fdbab710d86725b6eec9a49310f8",
+      "targetDigest": "c119f8fcc76dfcf8e0fae348abd44772dd37fdbab710d86725b6eec9a49310f8"
+    },
+    "skills/statechart/scripts/lean/pipeline.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/pipeline.ts",
+      "sourceDigest": "d52436adf46a06c01d14e587a5ef1b2067647927415f82726fb4e6ad44791a2e",
+      "targetDigest": "d52436adf46a06c01d14e587a5ef1b2067647927415f82726fb4e6ad44791a2e"
+    },
+    "skills/statechart/scripts/lean/run.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/run.ts",
+      "sourceDigest": "ae42db5267daf109f64c73908bcec379908582862091a34273324303cf148257",
+      "targetDigest": "ae42db5267daf109f64c73908bcec379908582862091a34273324303cf148257"
+    },
+    "skills/statechart/scripts/lean/toolchain.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/lean/toolchain.ts",
+      "sourceDigest": "765eb8738cd597b8b07618d121677e96729ccfdb7b9b8e182f0caacfc9add65d",
+      "targetDigest": "765eb8738cd597b8b07618d121677e96729ccfdb7b9b8e182f0caacfc9add65d"
+    },
     "skills/statechart/scripts/package.json": {
       "upstream": "pstack",
       "source": "skills/statechart/scripts/package.json",
@@ -743,8 +887,8 @@
     "skills/statechart/scripts/statechart.ts": {
       "upstream": "pstack",
       "source": "skills/statechart/scripts/statechart.ts",
-      "sourceDigest": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
-      "targetDigest": "c29b4e1ceb74bd9cddf6931b32ba27887851db2638ea71012189ad8e9dc6ef18"
+      "sourceDigest": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
+      "targetDigest": "5f91b2d94e2955145879f87ef42968235f44a524b6a27de4a70259a31103bd31"
     },
     "skills/statechart/scripts/test/chart.test.ts": {
       "upstream": "pstack",
@@ -2972,6 +3116,402 @@
       "sourceDigest": "12c8403517b423ea7af0ed5c5d788ff872f9ba127ca11555ae128076a27a83ca",
       "targetDigest": "12c8403517b423ea7af0ed5c5d788ff872f9ba127ca11555ae128076a27a83ca"
     },
+    "skills/statechart/scripts/test/lean-attribute.test.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-attribute.test.ts",
+      "sourceDigest": "1d47b3c4e09f66a98548466b91dfda90540b278d65ed2563943e6fef0969b74c",
+      "targetDigest": "1d47b3c4e09f66a98548466b91dfda90540b278d65ed2563943e6fef0969b74c"
+    },
+    "skills/statechart/scripts/test/lean-cli.test.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-cli.test.ts",
+      "sourceDigest": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067",
+      "targetDigest": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067"
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+      "sourceDigest": "cb3d1e48f2dd9bfd34453337ceda0b56cd4cd3f89bf69b177cfcf74b275f2c47",
+      "targetDigest": "f75965305bf0eae6b2cf25bce77a2cf56a8b2f795a867f051bcdb189ccdb5703"
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+      "sourceDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "targetDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+      "sourceDigest": "a82340e6f704788191288fd3427e64d72f80ad4402ececfed8c9587fcefb1a52",
+      "targetDigest": "a82340e6f704788191288fd3427e64d72f80ad4402ececfed8c9587fcefb1a52"
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+      "sourceDigest": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "targetDigest": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb"
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+      "sourceDigest": "66bc702eb4116daf4333edcf721c8a22d20a552c112edaad0f23a95d55d8b643",
+      "targetDigest": "66bc702eb4116daf4333edcf721c8a22d20a552c112edaad0f23a95d55d8b643"
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+      "sourceDigest": "b7b3813baaa966bffe900382ca8a0c19a61166eae798f7a0b0862d152dbc4caa",
+      "targetDigest": "b7b3813baaa966bffe900382ca8a0c19a61166eae798f7a0b0862d152dbc4caa"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+      "sourceDigest": "a48b5b3640fa34d508d4fd11161f5c31dc08ef89309c174886c3f85ed4032a36",
+      "targetDigest": "53aae0d03209c54a3d221cb237061f10a0471db462c08714cad9b24039925086"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+      "sourceDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "targetDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+      "sourceDigest": "6dc559d07add0d4703001a00825c58301d104ca5e4ea22ff8f33956fde3fa518",
+      "targetDigest": "6dc559d07add0d4703001a00825c58301d104ca5e4ea22ff8f33956fde3fa518"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+      "sourceDigest": "0d62d7ad9d629502ba7754986389338cd33628a6d1600cece882ec7ab3cd6ad1",
+      "targetDigest": "0d62d7ad9d629502ba7754986389338cd33628a6d1600cece882ec7ab3cd6ad1"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+      "sourceDigest": "0452d60b29b8392e2b38cf6afbd10654289db3ebb787b8079c1465fa5645c6c8",
+      "targetDigest": "0452d60b29b8392e2b38cf6afbd10654289db3ebb787b8079c1465fa5645c6c8"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+      "sourceDigest": "549810aa2bbdfd4ac72ff3b8f549e485e6466fb658a71336e52bd093f5502103",
+      "targetDigest": "549810aa2bbdfd4ac72ff3b8f549e485e6466fb658a71336e52bd093f5502103"
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+      "sourceDigest": "39ec9b1d213def24d61cb259a995df0dcdd4e86323f9858c30bb284a07b993ab",
+      "targetDigest": "dadaea4efce31360a86c6b286bbb93056699441441849549ff9d58c1aeb8858b"
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+      "sourceDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "targetDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+      "sourceDigest": "a4406ac1604aec18728995821d7e5bea5f6604f819bb8a31d3531a9f2178e709",
+      "targetDigest": "a4406ac1604aec18728995821d7e5bea5f6604f819bb8a31d3531a9f2178e709"
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+      "sourceDigest": "21b4f82bd00ccfff8ed7732d4ad34b3dc952d105085fc193c43592197e375a90",
+      "targetDigest": "21b4f82bd00ccfff8ed7732d4ad34b3dc952d105085fc193c43592197e375a90"
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+      "sourceDigest": "64c2568b90949e5a503a228cf747a1684bb2b1b0e00008280b472eefd4ef8c01",
+      "targetDigest": "64c2568b90949e5a503a228cf747a1684bb2b1b0e00008280b472eefd4ef8c01"
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+      "sourceDigest": "250e861134f2c08c1bf69c1c0e3bb69002ac71c90a1c771d46fed38da0db63f3",
+      "targetDigest": "250e861134f2c08c1bf69c1c0e3bb69002ac71c90a1c771d46fed38da0db63f3"
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+      "sourceDigest": "99d30c93753b62090e8e60430c3ec16ec79d7a1a673809f642835e1aa3db6760",
+      "targetDigest": "269f41e897aead427f85a963b51d745c660ac2a9820233d60fd2151f563a4919"
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+      "sourceDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "targetDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+      "sourceDigest": "94b51a4730c819a22ec856b43cc2dbd8dac06c7165b23ead0a1d38b2305a6de7",
+      "targetDigest": "94b51a4730c819a22ec856b43cc2dbd8dac06c7165b23ead0a1d38b2305a6de7"
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+      "sourceDigest": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "targetDigest": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb"
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+      "sourceDigest": "24606913213762943b3f1389da34d84f86a032aeaf452ec0797bcca9aa971d04",
+      "targetDigest": "24606913213762943b3f1389da34d84f86a032aeaf452ec0797bcca9aa971d04"
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+      "sourceDigest": "efdf8f59e2de22c6a099f82deeca86e8a5c553011361115b343c2d81e672301d",
+      "targetDigest": "efdf8f59e2de22c6a099f82deeca86e8a5c553011361115b343c2d81e672301d"
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+      "sourceDigest": "c4cf015df56c10dc7a9f80afac89d9b320b6a4cb8daab52d1debc63973d3eb86",
+      "targetDigest": "d61491532c67098e4034a3c617c6595d0866a61ddd3a6e358ac61eab2170393c"
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+      "sourceDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "targetDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+      "sourceDigest": "eea7b072dce25abb07d9123ddf50baed523da2e8c7a1b2f6fb691d6447dd070c",
+      "targetDigest": "eea7b072dce25abb07d9123ddf50baed523da2e8c7a1b2f6fb691d6447dd070c"
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+      "sourceDigest": "5f0374849709cb115bbf10d3a07f168eefb8a01536c37e2d1c614c281e193e05",
+      "targetDigest": "5f0374849709cb115bbf10d3a07f168eefb8a01536c37e2d1c614c281e193e05"
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+      "sourceDigest": "11f365ed65a15db04fe476df46f2916bd4706714e3c58b26382f6a95e4ee9d5c",
+      "targetDigest": "11f365ed65a15db04fe476df46f2916bd4706714e3c58b26382f6a95e4ee9d5c"
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+      "sourceDigest": "7158dfb17ecf56712e4413f950f79911b0cf931fdaa89830de15db54b42d2b91",
+      "targetDigest": "7158dfb17ecf56712e4413f950f79911b0cf931fdaa89830de15db54b42d2b91"
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+      "sourceDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "targetDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+      "sourceDigest": "468fed97e7a0c5227a5f4a0eaf9193d42130033e5bca1b34423354708a6c1ab6",
+      "targetDigest": "468fed97e7a0c5227a5f4a0eaf9193d42130033e5bca1b34423354708a6c1ab6"
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+      "sourceDigest": "b1fed26bf51cc1fea20d0571ee6d17c6809c6928504f60ef72a33990dae341b3",
+      "targetDigest": "f6ea3ac328fc2878a9a9d5faf06ece1efde91cf4f80104d99df6974002e96c59"
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+      "sourceDigest": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+      "targetDigest": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb"
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+      "sourceDigest": "edbb3aeffbf4ac61006a0185cdd1d957b4e57afdc1174f8cc7d642f6f52fa967",
+      "targetDigest": "edbb3aeffbf4ac61006a0185cdd1d957b4e57afdc1174f8cc7d642f6f52fa967"
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+      "sourceDigest": "9af8f3004d42413eecbda96e2637a3eef3ad415c5327d666c3edad8e31f08afd",
+      "targetDigest": "9af8f3004d42413eecbda96e2637a3eef3ad415c5327d666c3edad8e31f08afd"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+      "sourceDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "targetDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+      "sourceDigest": "344a485cf2c17282c61fed675db0b4b417ba90682755919583ce9be942913a6e",
+      "targetDigest": "344a485cf2c17282c61fed675db0b4b417ba90682755919583ce9be942913a6e"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+      "sourceDigest": "2f4f33fe078c581a11d0665a5d97c92b324e99356aabdedc2ea0c6c1439af6bf",
+      "targetDigest": "2f4f33fe078c581a11d0665a5d97c92b324e99356aabdedc2ea0c6c1439af6bf"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+      "sourceDigest": "2dadce0b17cd06279f96e089801df253c58be9cfad072ceecbe6e2ab1ce7376a",
+      "targetDigest": "1af31b0a53e7ac75b8cf363cf27ad18818c1ce4e870bd76a1ee2cfe71f01ee2e"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+      "sourceDigest": "2bf12895f873e729a699b32e31da8352e2575842c7716c4d8f53514976cf461a",
+      "targetDigest": "2bf12895f873e729a699b32e31da8352e2575842c7716c4d8f53514976cf461a"
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+      "sourceDigest": "b67d7a57f4809add4d8e33c1e89d76959af42922afcc77a8d3039d33c0c21d09",
+      "targetDigest": "b67d7a57f4809add4d8e33c1e89d76959af42922afcc77a8d3039d33c0c21d09"
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+      "sourceDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "targetDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+      "sourceDigest": "3a78309d07368054e08ee9f975cf9f97e089f85cfe8c963d89232f94ec7ea916",
+      "targetDigest": "3a78309d07368054e08ee9f975cf9f97e089f85cfe8c963d89232f94ec7ea916"
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+      "sourceDigest": "8db6b8334ec1b07b0be9f4c71e0e88cb341a8241f7e7af6538ef1ccd595a8370",
+      "targetDigest": "8db6b8334ec1b07b0be9f4c71e0e88cb341a8241f7e7af6538ef1ccd595a8370"
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+      "sourceDigest": "690cc4f26d12d384b2a0c7d550e13b7333791dff65e8f50cc4da59a517a08b47",
+      "targetDigest": "54f4b7144282b9a07cd2d789a07b2d3d73219460a03010c5bfbb4920a599665c"
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+      "sourceDigest": "29a5b6c8065a45016cd31746b3ef78b4f07be0e09c2ec7e53b77786664194c98",
+      "targetDigest": "29a5b6c8065a45016cd31746b3ef78b4f07be0e09c2ec7e53b77786664194c98"
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+      "sourceDigest": "a6a5ca2ebb11dd2be54cb411b73eb8c3b355c930a4fc1736e788c54b96d89939",
+      "targetDigest": "a6a5ca2ebb11dd2be54cb411b73eb8c3b355c930a4fc1736e788c54b96d89939"
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+      "sourceDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "targetDigest": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+      "sourceDigest": "1dcdf0d00cb9da6cd2a0e01e4e43a2b1548c83f9d89acf1ed94ed7ab1269b8ff",
+      "targetDigest": "1dcdf0d00cb9da6cd2a0e01e4e43a2b1548c83f9d89acf1ed94ed7ab1269b8ff"
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+      "sourceDigest": "8d1d4942fe8908637c9baa8974b1f7b69be1adb20660738f9394f7584639b747",
+      "targetDigest": "8d1d4942fe8908637c9baa8974b1f7b69be1adb20660738f9394f7584639b747"
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+      "sourceDigest": "87b39fc5472c2b9dffca1ab99d63291bf2d89bfe1d18d86d3146d2c977ae4143",
+      "targetDigest": "87b39fc5472c2b9dffca1ab99d63291bf2d89bfe1d18d86d3146d2c977ae4143"
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+      "sourceDigest": "070ebb567c76678b7a8d9d254f297991805c8bc58860594f872ae4f30af44709",
+      "targetDigest": "755cd2fba4d7c25fba68e83b75273cc84207c11302bb0016b8696adf20163164"
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+      "sourceDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "targetDigest": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+      "sourceDigest": "60eab0c02c3ef3b40bfa5c9150bdd3b884319f1cf40078ba237e8c83586d1690",
+      "targetDigest": "60eab0c02c3ef3b40bfa5c9150bdd3b884319f1cf40078ba237e8c83586d1690"
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+      "sourceDigest": "d3bc8088575f93962e55d28c66e0936f4048566e1d855267b635270965a13fd4",
+      "targetDigest": "d3bc8088575f93962e55d28c66e0936f4048566e1d855267b635270965a13fd4"
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+      "sourceDigest": "d80609eefe9918bbbdbcde8f2d184c6b599c1ff45d4734e190a1a6d93a1a4fd8",
+      "targetDigest": "d80609eefe9918bbbdbcde8f2d184c6b599c1ff45d4734e190a1a6d93a1a4fd8"
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+      "sourceDigest": "fcc0e88539c33834c4db59c54851fd92e930f6cf54fe48c3ed4fc62341e4adfe",
+      "targetDigest": "fcc0e88539c33834c4db59c54851fd92e930f6cf54fe48c3ed4fc62341e4adfe"
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+      "sourceDigest": "a2b27885634faa1ec5847ff37c493b70354278ffbbdfb3cbd4d5fee18c21a9a6",
+      "targetDigest": "badd9631cbeb1444946630c24f55b10427714e7c3068a3714001982d3b9ca499"
+    },
+    "skills/statechart/scripts/test/lean-deps.test.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-deps.test.ts",
+      "sourceDigest": "9cd77c18d07ef598642835e45542ade78988b206ecdad5520ffda0bc8e78527f",
+      "targetDigest": "9cd77c18d07ef598642835e45542ade78988b206ecdad5520ffda0bc8e78527f"
+    },
+    "skills/statechart/scripts/test/lean-live.test.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-live.test.ts",
+      "sourceDigest": "22dbeea6bbfb9c1c14e077d6c41af0e978ac61526157725472fb037c304b0121",
+      "targetDigest": "22dbeea6bbfb9c1c14e077d6c41af0e978ac61526157725472fb037c304b0121"
+    },
+    "skills/statechart/scripts/test/lean-render.test.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-render.test.ts",
+      "sourceDigest": "7dc81448fcf93cd6d73b65158813f7e964cd0ddb54faa684572ffd6dfe0a8576",
+      "targetDigest": "7dc81448fcf93cd6d73b65158813f7e964cd0ddb54faa684572ffd6dfe0a8576"
+    },
+    "skills/statechart/scripts/test/lean-steps.test.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-steps.test.ts",
+      "sourceDigest": "0b69522214bef8a7fc7c40f3db13d8e3764498d0aef2ce85ae11056f29766497",
+      "targetDigest": "0b69522214bef8a7fc7c40f3db13d8e3764498d0aef2ce85ae11056f29766497"
+    },
+    "skills/statechart/scripts/test/lean-view.test.ts": {
+      "upstream": "pstack",
+      "source": "skills/statechart/scripts/test/lean-view.test.ts",
+      "sourceDigest": "a61ac178d51a68ba70cd1d81e7a8c09416f539c04767df6759037b2d72594443",
+      "targetDigest": "a61ac178d51a68ba70cd1d81e7a8c09416f539c04767df6759037b2d72594443"
+    },
     "skills/statechart/scripts/test/messages.test.ts": {
       "upstream": "pstack",
       "source": "skills/statechart/scripts/test/messages.test.ts",
@@ -2981,8 +3521,8 @@
     "skills/statechart/scripts/test/pipeline.test.ts": {
       "upstream": "pstack",
       "source": "skills/statechart/scripts/test/pipeline.test.ts",
-      "sourceDigest": "0f091c3e6e104fd545e113ad437df8d4856618a775073a37d41050ebf663e479",
-      "targetDigest": "0f091c3e6e104fd545e113ad437df8d4856618a775073a37d41050ebf663e479"
+      "sourceDigest": "e2f6bc9809abad6036bf9993ab423150e04a4f6e57d0c9d02bddc6099a316803",
+      "targetDigest": "e2f6bc9809abad6036bf9993ab423150e04a4f6e57d0c9d02bddc6099a316803"
     },
     "skills/statechart/scripts/test/plain-tlc.test.ts": {
       "upstream": "pstack",
@@ -3017,14 +3557,14 @@
     "skills/statechart/scripts/worker.ts": {
       "upstream": "pstack",
       "source": "skills/statechart/scripts/worker.ts",
-      "sourceDigest": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
-      "targetDigest": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b"
+      "sourceDigest": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
+      "targetDigest": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58"
     },
     "skills/statechart/SKILL.md": {
       "upstream": "pstack",
       "source": "skills/statechart/SKILL.md",
-      "sourceDigest": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
-      "targetDigest": "de76765979938799e1554df40d75ebd3b116b5cf0947a07b939d4972e1e4fa3b"
+      "sourceDigest": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
+      "targetDigest": "bad8dbf5a9eee536e15d9218c85378bea0512111d565c5a44ff28ff392a1d27b"
     },
     "skills/swarm/SKILL.md": {
       "upstream": "pstack",
@@ -3357,13 +3897,13 @@
     "pstack:skills/poteto-help/references/recipes.md": {
       "upstream": "pstack",
       "source": "skills/poteto-help/references/recipes.md",
-      "sourceDigest": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
+      "sourceDigest": "2ae5ce6cfd8724a23a01e95863768aa30f2128564327a5abb688a336f31727ce",
       "reason": "Links to repository pages the default installer does not ship. The local mstack-help skill replaces it and points at public URLs for those pages."
     },
     "pstack:skills/poteto-help/SKILL.md": {
       "upstream": "pstack",
       "source": "skills/poteto-help/SKILL.md",
-      "sourceDigest": "d6d72057e5cdfa5cebeec88ee50d1ebf8f46f2e64788f5580968a73a16aba08d",
+      "sourceDigest": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
       "reason": "Links to repository pages the default installer does not ship. The local mstack-help skill replaces it and points at public URLs for those pages."
     }
   }
