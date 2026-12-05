@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.15.0 - 2026-12-05
+
+### Changes
+
+- Sync pstack to `0.15.51`: add `/reframe`, which teaches the expert terms
+  for what you are building, and `/no-prose`, which replaces enforceable
+  agent-facing prose with checks and prunes the rest by blinded ablation.
+- `/statechart` also compiles a Lean 4 proof into a lemma graph and proof
+  tree, flagging unproven gaps, failing steps, native code, and custom axioms.
+- The `meta-mode` Eval playbook preregisters controls, runs control and
+  negative-control arms, and grades deterministically before a blinded judge.
+- Record harness versions reviewed on 2026-12-05: Codex 0.174.0, Claude Code
+  2.1.337, OpenCode 2.4.5 and 1.19.6, pi 1.8.0, Antigravity 1.5.24, and Grok
+  1.0.104. Runtime arguments are unchanged.
+
+### Verification
+
+GitHub Actions cannot start runs on this account, so `npm test` and
+`npm run check-package` ran locally through the Fleet `local-ci/verify` gate.
+PR #65 also ran the statechart portable suite on Windows and the Lean tests on
+Linux.
+
 ## 0.14.0 - 2026-11-23
 
 ### Changes
