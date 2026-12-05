@@ -10,7 +10,7 @@ skill instructions stay free of vendor-specific paths and commands.
 
 ![mstack portable engineering skills across Codex, Claude Code, OpenCode, pi, Grok, Antigravity, and T3 Code](https://raw.githubusercontent.com/3metaJun/mstack/main/.github/assets/social-preview.png)
 
-The bundle carries 61 skills: 57 adapted from
+The bundle carries 63 skills: 59 adapted from
 [`pstack`](https://github.com/cursor/plugins/tree/main/pstack/skills), three
 from [`mattpocock/skills`](https://github.com/mattpocock/skills), and the local
 `mstack-help` entry skill. Source revisions and licenses live in
@@ -20,7 +20,7 @@ from [`mattpocock/skills`](https://github.com/mattpocock/skills), and the local
 
 Node.js 18 or newer is required.
 
-Install all 61 skills for every supported harness:
+Install all 63 skills for every supported harness:
 
 ```bash
 npx @3metajun/mstack --harness all
@@ -90,7 +90,7 @@ npx @3metajun/mstack --harness codex,claude,pi --project /path/to/repo
 
 ### Claude Code plugin
 
-This repository is also a Claude Code plugin marketplace shipping all 61 skills,
+This repository is also a Claude Code plugin marketplace shipping all 63 skills,
 both agents (`mstack:meta-agent`, `mstack:comment-reviewer`), `tools/meta-mode/`,
 and an opt-out `SessionStart` routing hook (`"sessionHook": false` in
 `~/.config/mstack/models.json`; see
@@ -213,7 +213,7 @@ uses the CLI default. `--all-models` requires `--read-only`.
 
 ## Included skills
 
-The 61 skills cover:
+The 63 skills cover:
 
 - **Orchestration (`meta-mode`):** 22 playbooks (investigation, bug fix, perf,
   hillclimb, runtime/trace forensics, feature, refactoring, prototype, visual
@@ -224,7 +224,7 @@ The 61 skills cover:
   type discipline, idempotence, verification, sequencing, root-cause fixes,
   context guarding, and structural encoding.
 - **Understanding and design:** `how`, `why`, `teach`, `recall`, `ketchup`,
-  `ketchup-video`, `in-your-own-words`, `sharpen`, `architect`, `arena`,
+  `ketchup-video`, `in-your-own-words`, `sharpen`, `reframe`, `architect`, `arena`,
   `swarm`, `blast-radius`, `codebase-design`, `figure-it-out`,
   `show-me-your-work`.
 - **Quality and verification:** `diagnosing-bugs`, `tdd`, `interrogate`,
@@ -233,7 +233,7 @@ The 61 skills cover:
   `maintain-formal-verification-skill`, `typescript-best-practices`,
   `no-comments`, `unslop`, `technical-writing`, `writing-for-agents`.
 - **Customization and setup:** `setup-mstack`, `mstack-help`, `automate-me`,
-  `reflect`, `correct`, `bro`, `make-bot-ui`.
+  `reflect`, `correct`, `no-prose`, `bro`, `make-bot-ui`.
 
 ### Session history recovery and project playbooks
 
@@ -261,15 +261,15 @@ strict tool allowlists):
 npm run smoke-harnesses -- --harness all --require-installed
 ```
 
-| Harness | Reviewed stable (2026-11-12) | Verification |
+| Harness | Reviewed stable (2026-12-05) | Verification |
 | --- | --- | --- |
-| Codex CLI | [0.167.2](https://github.com/openai/codex/releases/tag/rust-v0.167.2) | npm metadata and release, `exec --help` from the npm package |
-| Claude Code | [2.1.322](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) | npm metadata, local version, `--help` |
-| OpenCode 2 | [2.2.7](https://github.com/anomalyco/opencode/releases/tag/v2.2.7) | npm metadata, local version, `run --help`, live `run --agent plan`, `recall` list/read, `api skill.list` |
-| OpenCode 1 | [1.19.5](https://github.com/anomalyco/opencode/releases/tag/v1.19.5) | npm metadata and release, live `run --agent plan`, `recall` list/read from the npm package |
-| pi | [1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2) | `@earendil-works/pi-coding-agent` metadata and release, `--help` |
-| Antigravity | [1.5.6](https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/windows_amd64.json) | Official manifest, binary SHA512, downloaded binary version, `--help` |
-| Grok Build | 1.0.77 | `grok update --check --json`; `--help` from local 1.0.70 |
+| Codex CLI | [0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | npm metadata and release, local version, `exec --help`, live read-only smoke |
+| Claude Code | [2.1.337](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) | npm metadata, local version, `--help`, live read-only smoke |
+| OpenCode 2 | [2.4.5](https://github.com/anomalyco/opencode/releases/tag/v2.4.5) | npm metadata and release, local version, `run --help`, `run --agent plan` start, `recall` list/read, `api skill.list` |
+| OpenCode 1 | [1.19.6](https://github.com/anomalyco/opencode/releases/tag/v1.19.6) | npm metadata and release, `run --help` from the npm package |
+| pi | [1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | `@earendil-works/pi-coding-agent` metadata and release, local version, `--help`, live read-only smoke |
+| Antigravity | [1.5.24](https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/windows_amd64.json) | Official manifest, binary SHA512, downloaded binary version, `--help`; live read-only smoke from local 1.5.20 |
+| Grok Build | 1.0.104 | `grok update --check --json`; `--help` and live read-only smoke from local 1.0.97 |
 
 OpenCode 2 (`@opencode/cli`) removed `run --pure`, so `profiles/harnesses.json`
 runs `opencode run` without it (leaving OpenCode 1 external plugins enabled) and

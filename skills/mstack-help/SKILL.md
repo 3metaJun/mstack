@@ -64,6 +64,7 @@ The default answer is `meta-mode`, which runs most of the others when its steps 
 | The user wants to | Skill |
 |---|---|
 | Do any non-trivial task with rigor | `meta-mode` |
+| Learn the expert words for what they're building, with every cited source checked, and get their description rewritten with them | `reframe` |
 | Know how code works now, or where new code should live | `how` |
 | Know why code is shaped this way | `why` |
 | Understand a change or subsystem plainly | `teach` |
@@ -91,6 +92,7 @@ The default answer is `meta-mode`, which runs most of the others when its steps 
 | Turn their own working habits into a personal mode skill | `automate-me` |
 | Turn what a finished task taught into skill edits | `reflect` |
 | Stop agents repeating the same mistake in this repository | `correct` |
+| Audit agent-facing prose, replace enforceable rules with checks, and prune the rest by blinded ablation | `no-prose` |
 | Build a page whose buttons wake a bot over a webhook | `make-bot-ui` |
 | Find their way around mstack | `mstack-help` |
 
@@ -101,6 +103,7 @@ Close calls:
 - `how` explains what the code does. `why` explains the reasons. `teach` runs both and explains the result plainly.
 - `arena` gives every worker the same brief and merges the best parts. `swarm` splits work into slices or a race and returns one report.
 - `interrogate` reviews the diff. `blast-radius` looks for breakage outside it and proves the one fact that makes the change safe. Prefer `blast-radius`, a prototype, or formal verification: evidence settles a contested change better than another round of review.
+- `correct` starts from recurring agent mistakes and encodes fixes. `no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails blinded ablation.
 - `figure-it-out` designs one rigorous run for large, cross-cutting, or unattended work. The Autonomous run playbook drives one task to a finish condition.
 
 ## Playbooks and principles

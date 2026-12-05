@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/cursor/plugins/tree/main/pstack",
-  "commit": "0b46ec399d55f2829e88822998f53b84944837d3",
+  "commit": "a0ddd1a6e4d568ff68fd6a7c3612192808f19c8e",
   "canonicalSkills": {
     "architect": {
       "source": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0",
@@ -74,13 +74,17 @@
       "source": "ad19d0bc6764287ec08c2521701974e7dac941f72e4d0fe81a24f4614494586f",
       "target": "2f04984c34d64ad8119eac43f24298d480528b14a9876d672aee0c942aa0c2da"
     },
+    "meta-mode": {
+      "source": "1f72877e20cc2dbc412a82159d12d3334b8d6b37559102a509eb423231716031",
+      "target": "8c871576f1349ec8aecf358e41e01ee9b88701cc1698ff8c97e7f134cc2f5938"
+    },
     "no-comments": {
       "source": "741467a4600b1813cde46a9c58173e9ab444c3874c5262435c9991adcb59ed3f",
       "target": "2c88bf5a30c8d0d4c9d901a9413015a8834bb519cb813e65db5fcedd5daa2144"
     },
-    "meta-mode": {
-      "source": "1f72877e20cc2dbc412a82159d12d3334b8d6b37559102a509eb423231716031",
-      "target": "8c871576f1349ec8aecf358e41e01ee9b88701cc1698ff8c97e7f134cc2f5938"
+    "no-prose": {
+      "source": "bbc0a4c4239c24364a82cbc6bcf3f3e38b3f11d59f6638f803193c72fad295b2",
+      "target": "3cced2d83dbc9fb05c2bec16b578844098cc184d7091fafc86fe37b2adcc4443"
     },
     "principle-attack-the-premise": {
       "source": "831e916c540f4b6b720b7472aeea6e6ef93996655e36cc2517221f6f2081b480",
@@ -186,6 +190,10 @@
       "source": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e",
       "target": "9228fa832d848df1bb177b1c444330767280230454f988ad5fe4f96535a3fa21"
     },
+    "reframe": {
+      "source": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+      "target": "889d63ecd9a93b6b211f2036b18b03e24e60f25baa14ca411f1e2dbf2c65fa29"
+    },
     "setup-mstack": {
       "source": "ce951595f47ed635b570ce2af62ec0cfbe79ce8077acc41f9bb56aeae5f61d96",
       "target": "dc000aa121c9a865ce969f47d988769fa6ae1c15cd864041ad71144c6b2386ce"
@@ -199,8 +207,8 @@
       "target": "20d578cc528fb0519b0db38d8083e63bbf3a5491f80fd49b6c77bd67a1b11cb3"
     },
     "statechart": {
-      "source": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
-      "target": "de76765979938799e1554df40d75ebd3b116b5cf0947a07b939d4972e1e4fa3b"
+      "source": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
+      "target": "bad8dbf5a9eee536e15d9218c85378bea0512111d565c5a44ff28ff392a1d27b"
     },
     "swarm": {
       "source": "887645e9859150e575bffa47cefa4eb5d1e9d0160d68841ba677af8d82516bf6",
@@ -288,8 +296,8 @@
       "reason": "Point session pickup at the portable project-local resume checkpoint."
     },
     "docs/guide/06-verify-and-ship.md": {
-      "source": "7a73f59863198ea5d96dcc0db75678aa1af84d8fe99a0de46aa7ab81f87c2f1b",
-      "target": "225119c4f462ba11b2c71a3be2bc3ae734b8bca3ef33f531de4200f6aad8df02",
+      "source": "957e3a0b32c432770e262df3d34aefe7297885039ac27afa9b6b742775d4256d",
+      "target": "ffac0c9ee83b1b16fda17de041f2d0c6aa77b3ffe559ed563944b940e65b15cd",
       "reason": "Document one canonical verification contract and the mixed pstack/mstack project workflow."
     },
     "docs/guide/07-overnight.md": {
@@ -324,14 +332,14 @@
     },
     "guide": {
       "docs/guide/01-setup.md": "4dff5c693f6c89df4e889a80d76f8c03cd1d55b4cb0927604d972a4ffe3a17fb",
-      "docs/guide/02-meta-mode.md": "3ccaa8b42fc0732ce6fb29333d68dfda44f17e879ee4bd24ed1ccd954b50a420",
+      "docs/guide/02-meta-mode.md": "5b2ef49d88e9c3809a3ee80ca5ee87ffed1f2fe5ac440ec206cb5d5a25f49e2e",
       "docs/guide/03-understand.md": "2db6f7cc6437c4069585bf546338bf9db606beff595fbec2759d1314bdc7fbab",
       "docs/guide/04-design.md": "d04c999f302b9c565c9fee82764b0815dbbcb8016f1695fc889a28dbad2f25e1",
       "docs/guide/05-build-and-clean.md": "6af80c208bae5130b2ee4d2336efb8097619ea237693f39df8967777ef5f4049",
-      "docs/guide/06-verify-and-ship.md": "7a73f59863198ea5d96dcc0db75678aa1af84d8fe99a0de46aa7ab81f87c2f1b",
+      "docs/guide/06-verify-and-ship.md": "957e3a0b32c432770e262df3d34aefe7297885039ac27afa9b6b742775d4256d",
       "docs/guide/07-overnight.md": "73cf49e1158823ececd06b8bb6a4b00f1c3c4686cced45374d43062dcb259248",
       "docs/guide/08-principles.md": "967788be974cc6fb1392969ed1d8e0d3c64eecd5a9f28f06bbe33238fe8146b9",
-      "docs/guide/09-make-it-yours.md": "62cb24b04190914df693aa8bcf66a96c8105d085fd4ddef93cd41f21661f5b3a",
+      "docs/guide/09-make-it-yours.md": "3db7b2885b4a05f401160476f2d56cf6b2296db01458925072782271789c5e6d",
       "docs/guide/10-recipes-and-pitfalls.md": "bfddf5076c5fff099edebe88fccea21f28587dfb5d5438a1bc3ed1f4b2a1c613",
       "docs/guide/README.md": "45345d9749cf4e08aaaafbc5230d23b2fed937d63a68201290714d775765f5c0",
       "docs/guide/images/design.jpg": "b8ed07427f6a0c37dd8ba97961fc0eb5071efeee6c4a230648bdb7547f6f2a8f",
