@@ -3,13 +3,16 @@
 This page records the vendor rules that shape mstack's adapters. The links point
 to the official documentation used for each entry.
 
-On 2026-12-05, release metadata and CLI help were checked against the
+On 2026-12-18, release metadata and CLI help were checked against the
 [reviewed harness versions](../README.md#smoke-test-and-reviewed-harness-versions). The runtime
 arguments in `profiles/harnesses.json` remain supported. A read-only live smoke
-prompt passed on Codex, Claude Code, pi, Antigravity, and Grok. On OpenCode 2,
-`run --agent plan` started the plan agent, but the configured model providers
-refused the request, so that prompt did not finish. The other behavior
-observations below keep their original tested versions.
+prompt passed on Codex, Claude Code, and pi. OpenCode 2 started the plan agent
+and Antigravity and Grok accepted the runtime arguments, but each stopped at
+authentication (an expired OpenCode API key, an Antigravity account eligibility
+check, and a signed-out Grok CLI), so those prompts did not finish. On OpenCode
+2.6.3, `opencode api skill.list` still resolved each mstack skill from
+`~/.agents/skills/`. The other behavior observations below keep their original
+tested versions.
 
 ## Skill locations and frontmatter
 
@@ -127,6 +130,13 @@ Harness without a typed-skill entry point can still load a principle or workflow
 from its description. The cost is the listing budget: every description is in
 the session's skill listing. Revisit this per Harness, in its adapter, if that
 budget becomes the limit.
+
+Codex is the exception since 0.176.0
+([#65812](https://github.com/openai/codex/pull/65812)): its model-facing skill
+catalog keeps each skill's name and path but omits the description by default,
+so the model chooses a skill by name unless the user sets
+`features.omit_skill_descriptions = false` in the Codex config. Typed
+invocation such as `$meta-mode` is unaffected.
 
 The plugin also carries a `SessionStart` hook. Claude Code loads
 `hooks/hooks.json` from the plugin root by default, so `plugin.json` does not
