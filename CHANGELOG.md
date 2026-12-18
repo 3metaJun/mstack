@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.15.1 - 2026-12-18
+
+### Changes
+
+- Record harness versions reviewed on 2026-12-18: Codex 0.179.0, Claude Code
+  2.1.352, OpenCode 2.6.4 and 1.19.6, pi 1.10.0, Antigravity 1.6.0, and Grok
+  1.0.112. Runtime arguments are unchanged. pstack has no commits after
+  `0.15.51`, so the upstream pins stay.
+- Document that Codex 0.176.0 and later omit skill descriptions from the
+  model-facing skill catalog by default, so the model picks skills by name
+  unless `features.omit_skill_descriptions = false` is set.
+
+### Verification
+
+GitHub Actions cannot start runs on this account, so `npm test` and
+`npm run check-package` ran locally through the Fleet `local-ci/verify` gate.
+A live read-only smoke prompt passed on Codex, Claude Code, and pi.
+
 ## 0.15.0 - 2026-12-05
 
 ### Changes
