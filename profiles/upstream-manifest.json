@@ -44,7 +44,7 @@
     },
     "how": {
       "source": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680",
-      "target": "44405554279e535e903609b8b2f5161003382d54d6ff9d701c1fcc2471bb0732"
+      "target": "7e36175607ba6c7d3f8b6ef85cb1a1c372d1d055e4f167ee1ff9cdab1586bbac"
     },
     "in-your-own-words": {
       "source": "fa8ba74e27d7be371dc270ec78bbf816411477d0dfab185356c861ac8dd413ad",
@@ -292,8 +292,8 @@
     },
     "docs/guide/03-understand.md": {
       "source": "2db6f7cc6437c4069585bf546338bf9db606beff595fbec2759d1314bdc7fbab",
-      "target": "2db6f7cc6437c4069585bf546338bf9db606beff595fbec2759d1314bdc7fbab",
-      "reason": "Point session pickup at the portable project-local resume checkpoint."
+      "target": "e52bd85ae3cbfdf028916129e207fcaf7fb0ca4ffb50bc26d5bb97921169ea5b",
+      "reason": "Point session pickup at the portable project-local resume checkpoint, and describe the direct-first /how."
     },
     "docs/guide/06-verify-and-ship.md": {
       "source": "957e3a0b32c432770e262df3d34aefe7297885039ac27afa9b6b742775d4256d",

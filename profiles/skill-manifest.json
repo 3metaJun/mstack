@@ -139,7 +139,7 @@
       "upstream": "pstack",
       "source": "skills/how/SKILL.md",
       "sourceDigest": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680",
-      "targetDigest": "44405554279e535e903609b8b2f5161003382d54d6ff9d701c1fcc2471bb0732"
+      "targetDigest": "7e36175607ba6c7d3f8b6ef85cb1a1c372d1d055e4f167ee1ff9cdab1586bbac"
     },
     "skills/in-your-own-words/SKILL.md": {
       "upstream": "pstack",
@@ -217,7 +217,7 @@
       "upstream": "pstack",
       "source": "skills/poteto-mode/playbooks/bug-fix.md",
       "sourceDigest": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
-      "targetDigest": "121fbaba1c2df3ea6a08753393cd5d81ea9efc84c26c9c14d4b0eda461cd9872"
+      "targetDigest": "d617e4150fd81a0e7c1522f77a5e1c6b8b047dd8a3d3d9a78d7ca3c0ae1b49d2"
     },
     "skills/meta-mode/playbooks/eval.md": {
       "upstream": "pstack",
@@ -229,7 +229,7 @@
       "upstream": "pstack",
       "source": "skills/poteto-mode/playbooks/feature.md",
       "sourceDigest": "beb7b527049eab12052deac8a32e6ee7f6cf26e7ebffb3c3f5d6cead1ec7df7e",
-      "targetDigest": "0848db872c7fc6e7a1a6edbceb9665a64ea254a418faaabb0896b6e6bc065c1f"
+      "targetDigest": "e08a1b652bf494d1c3a4da8c83b608f5a810248097fc7e58be50ce498cd30fc4"
     },
     "skills/meta-mode/playbooks/hillclimb.md": {
       "upstream": "pstack",
@@ -277,7 +277,7 @@
       "upstream": "pstack",
       "source": "skills/poteto-mode/playbooks/refactoring.md",
       "sourceDigest": "f11ff3c3ff0ea09d3ce2db0a3c11be3a3c11c279c04b83324723d0e0f984755b",
-      "targetDigest": "300485a249c6583b1c8b3b36a5eb6493fee10a5853d519c80b41ae4edb37b244"
+      "targetDigest": "f6ffc8319ac71984507dc6c4bf3a32494914e5651c3ba9a1f9e6a26716c6b05d"
     },
     "skills/meta-mode/playbooks/runtime-forensics.md": {
       "upstream": "pstack",
