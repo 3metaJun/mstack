@@ -8,7 +8,7 @@
     },
     "arena": {
       "source": "98288bee8e2bb9f223d46ff3622c7097df50a8a2fbc74d179e19d79c928160ff",
-      "target": "817ae3cdd751bd7ea04c8b3a8a05f6d65d4c603a7df260e0f464164ed1f36ff5"
+      "target": "bbc93d21f14b8cb2c5ad55d503e8c8ba54c69c5316623904f8ccaaab826ef96d"
     },
     "automate-me": {
       "source": "a7745bf591437bc46791b1ed169152aeba72940003f27fea198bc8e30b8bcff5",
@@ -44,7 +44,7 @@
     },
     "how": {
       "source": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680",
-      "target": "cf2574ea44c462e53254df26bdc7cc3a485c6538b10e8a709b2f1243dd1c725a"
+      "target": "7e36175607ba6c7d3f8b6ef85cb1a1c372d1d055e4f167ee1ff9cdab1586bbac"
     },
     "in-your-own-words": {
       "source": "fa8ba74e27d7be371dc270ec78bbf816411477d0dfab185356c861ac8dd413ad",
@@ -292,8 +292,8 @@
     },
     "docs/guide/03-understand.md": {
       "source": "2db6f7cc6437c4069585bf546338bf9db606beff595fbec2759d1314bdc7fbab",
-      "target": "2db6f7cc6437c4069585bf546338bf9db606beff595fbec2759d1314bdc7fbab",
-      "reason": "Point session pickup at the portable project-local resume checkpoint."
+      "target": "e52bd85ae3cbfdf028916129e207fcaf7fb0ca4ffb50bc26d5bb97921169ea5b",
+      "reason": "Point session pickup at the portable project-local resume checkpoint, and describe the direct-first /how."
     },
     "docs/guide/06-verify-and-ship.md": {
       "source": "957e3a0b32c432770e262df3d34aefe7297885039ac27afa9b6b742775d4256d",
