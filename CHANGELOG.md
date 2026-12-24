@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.15.3 - 2026-12-24
+
+### Changes
+
+- Let the lead agent do small work directly. The bug-fix, feature, perf-issue,
+  and refactoring playbooks and `/how` now delegate only a wide investigation or
+  a change large enough to repay a handoff. The lead still reviews and verifies.
+- Replace harness-specific wording in `/arena` and the autonomous-run playbook.
+- Skill authoring: give the reason for a rule when the agent could not infer it.
+
+### Verification
+
+The full `validate` workflow passed on Linux, macOS, and Windows.
+
 ## 0.15.2 - 2026-12-24
 
 ### Changes
