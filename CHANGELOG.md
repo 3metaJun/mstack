@@ -16,12 +16,13 @@
 
 - The project receipt test ignores inherited `GIT_CONFIG_*` overrides, so it
   passes under runners that force line endings.
+- Fix the `/statechart` type errors that failed its CI job, and correct 11
+  upstream digests for `.lean` files that came from a CRLF checkout.
 
 ### Verification
 
-GitHub Actions cannot start runs on this account, so `npm test` and
-`npm run check-package` ran locally through the Fleet `local-ci/verify` gate.
-A live read-only smoke prompt passed on Codex, Claude Code, and pi.
+The full `validate` workflow passed on Linux, macOS, and Windows. A live
+read-only smoke prompt passed on Codex, Claude Code, and pi.
 
 ## 0.15.1 - 2026-12-18
 

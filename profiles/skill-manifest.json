@@ -918,7 +918,7 @@
       "upstream": "pstack",
       "source": "skills/statechart/scripts/test/cli.test.ts",
       "sourceDigest": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7",
-      "targetDigest": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7"
+      "targetDigest": "de353e73381152ea646d09612bb61a59bb644ae4e71a971b4c7d23e127950756"
     },
     "skills/statechart/scripts/test/config-fuzz.test.ts": {
       "upstream": "pstack",
