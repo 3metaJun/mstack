@@ -261,15 +261,15 @@ strict tool allowlists):
 npm run smoke-harnesses -- --harness all --require-installed
 ```
 
-| Harness | Reviewed stable (2026-12-18) | Verification |
+| Harness | Reviewed stable (2026-12-24) | Verification |
 | --- | --- | --- |
-| Codex CLI | [0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) | npm metadata and release, local version, `exec --help`, live read-only smoke |
-| Claude Code | [2.1.352](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) | npm `latest` metadata (`stable` is 2.1.345), local version, `--help`, live read-only smoke |
-| OpenCode 2 | [2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4) | npm metadata and release; `run --help`, `run --agent plan` start, `recall --help`, `api skill.list` from local 2.6.3 |
+| Codex CLI | [0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | npm metadata and release, local version, `exec --help`, live read-only smoke |
+| Claude Code | [2.1.358](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) | npm `latest` metadata (`stable` is 2.1.352), local version, `--help`, live read-only smoke |
+| OpenCode 2 | [2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) | npm metadata and release, `run --help` from the npm package; `recall` list and `api skill.list` from local 2.6.6; live smoke stopped at an expired API key |
 | OpenCode 1 | [1.19.6](https://github.com/anomalyco/opencode/releases/tag/v1.19.6) | npm metadata and release, `run --help` from the npm package |
-| pi | [1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) | `@earendil-works/pi-coding-agent` metadata and release, local version, `--help`, live read-only smoke |
-| Antigravity | [1.6.0](https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/windows_amd64.json) | Official manifest, local version, `--help`; live smoke stopped at the account eligibility check |
-| Grok Build | 1.0.112 | `grok update --check --json`; `--help` from local 1.0.97; live smoke stopped at sign-in |
+| pi | [1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0) | `@earendil-works/pi-coding-agent` metadata and release, local version, `--help`, live read-only smoke |
+| Antigravity | [1.6.4](https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/windows_amd64.json) | Official manifest, local version, `--help`; live smoke stopped at sign-in |
+| Grok Build | 1.0.116 | `grok update --check --json`; `--help` from local 1.0.97; live smoke stopped at sign-in |
 
 OpenCode 2 (`@opencode/cli`) removed `run --pure`, so `profiles/harnesses.json`
 runs `opencode run` without it (leaving OpenCode 1 external plugins enabled) and

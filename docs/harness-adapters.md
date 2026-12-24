@@ -3,14 +3,13 @@
 This page records the vendor rules that shape mstack's adapters. The links point
 to the official documentation used for each entry.
 
-On 2026-12-18, release metadata and CLI help were checked against the
+On 2026-12-24, release metadata and CLI help were checked against the
 [reviewed harness versions](../README.md#smoke-test-and-reviewed-harness-versions). The runtime
 arguments in `profiles/harnesses.json` remain supported. A read-only live smoke
-prompt passed on Codex, Claude Code, and pi. OpenCode 2 started the plan agent
-and Antigravity and Grok accepted the runtime arguments, but each stopped at
-authentication (an expired OpenCode API key, an Antigravity account eligibility
-check, and a signed-out Grok CLI), so those prompts did not finish. On OpenCode
-2.6.3, `opencode api skill.list` still resolved each mstack skill from
+prompt passed on Codex, Claude Code, and pi. OpenCode 2, Antigravity, and Grok
+stopped at authentication (an expired OpenCode API key and signed-out
+Antigravity and Grok CLIs), so those prompts did not finish. On OpenCode 2.6.6,
+`opencode api skill.list` still resolved mstack skills from
 `~/.agents/skills/`. The other behavior observations below keep their original
 tested versions.
 
@@ -147,9 +146,9 @@ every platform, and it fails open. The off switch is `"sessionHook": false` in
 `~/.config/mstack/models.json`. The installer adapter cannot ship this hook
 cleanly: registering it means merging into the user's `settings.json`, which
 mstack leaves to the user, so installer-only setups have no hook. Subagent
-effort is not adapted either. Claude Code's Agent tool accepts no per-call
-effort and Codex agent conversion rejects an `effort` field, so `agents/` stays
-one file per role; see the
+effort is not adapted either. Claude Code's Agent tool accepts a per-call
+`effort` since 2.1.292, and Codex agent conversion rejects an `effort` field, so
+`agents/` stays one file per role; see the
 [guide page](./guide/12-claude-code-routing.md#effort-levels).
 
 Claude's skill-authoring documentation lists a 1,024-character `description`
