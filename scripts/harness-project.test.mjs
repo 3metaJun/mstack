@@ -11,6 +11,11 @@ const cli = join(repo, "scripts/check-harness-policy.mjs");
 const version = JSON.parse(readFileSync(join(repo, "package.json"), "utf8")).version;
 const pstack = "7366ac128bdf95f45e6734f412b49a4031800169";
 
+// Inherited GIT_CONFIG_COUNT entries outrank the fixture repositories' own config, such as core.autocrlf.
+for (const name of Object.keys(process.env)) {
+  if (/^GIT_CONFIG_(COUNT|KEY_\d+|VALUE_\d+)$/i.test(name)) delete process.env[name];
+}
+
 function git(root, ...args) {
   return execFileSync("git", ["-C", root, ...args], { encoding: "utf8", windowsHide: true }).trim();
 }

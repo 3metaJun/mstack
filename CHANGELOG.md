@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.15.2 - 2026-12-24
+
+### Changes
+
+- Record harness versions reviewed on 2026-12-24: Codex 0.180.0, Claude Code
+  2.1.358, OpenCode 2.6.7 and 1.19.6, pi 1.11.0, Antigravity 1.6.4, and Grok
+  1.0.116. Runtime arguments are unchanged. pstack has no commits after
+  `0.15.51`, so the upstream pins stay.
+- Correct the Claude Code effort guidance: the Agent tool accepts a per-call
+  `effort` since 2.1.292, and `CLAUDE_CODE_SUBAGENT_EFFORT` sets a default for
+  subagents since 2.1.316.
+
+### Tests
+
+- The project receipt test ignores inherited `GIT_CONFIG_*` overrides, so it
+  passes under runners that force line endings.
+- Fix the `/statechart` type errors that failed its CI job, and correct 11
+  upstream digests for `.lean` files that came from a CRLF checkout.
+
+### Verification
+
+The full `validate` workflow passed on Linux, macOS, and Windows. A live
+read-only smoke prompt passed on Codex, Claude Code, and pi.
+
 ## 0.15.1 - 2026-12-18
 
 ### Changes
